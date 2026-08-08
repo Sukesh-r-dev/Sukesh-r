@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **AI HealthCare Assistant**
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently learning **New AI teachnologies**
 
 - 👨‍💻 All of my projects are available at [https://sukeshr.netlify.app/](https://sukeshr.netlify.app/)
 
