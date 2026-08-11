@@ -70,10 +70,13 @@
 
 ---
 
-### 📊 GitHub Stats
+<h3 align="center">📊 GitHub Overview</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sukesh-r-dev&show_icons=true&theme=dark&hide_border=true" alt="Sukesh's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <a href="https://github.com/Sukesh-r-dev">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sukesh-r-dev&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="Sukesh's GitHub Stats" />
+  </a>
+  <a href="https://github.com/Sukesh-r-dev">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top Languages" />
+  </a>
 </p>
