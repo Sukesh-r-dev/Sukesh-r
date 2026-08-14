@@ -60,28 +60,30 @@
 
 ---
 
-## 🚀 Key Projects
+## 🚀 Featured Projects
 
-| Project | Tech Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **AI Healthcare Assistant** | Python, Django, React, PyTorch, OpenCV | Intelligent diagnostic support system featuring medical image evaluation and NLP patient query analysis. | [Live Demo](https://sukeshr.netlify.app/) \| [Repository](#) |
-| **Full-Stack Web App** | React, Node.js, PostgreSQL, TailwindCSS | High-performance dashboard with real-time analytics, user authentication, and responsive UI design. | [Live Demo](#) \| [Repository](#) |
+| Project & Focus | Core Tech Stack | Highlights & Architecture | Source Code |
+| :--- | :--- | :--- | :---: |
+| **AI Healthcare Assistant**<br><sub>*AI/ML & Computer Vision*</sub> | `Python` `Django` `React` `PyTorch` `OpenCV` | • Integrated deep learning models for medical image classification & evaluation.<br>• Implemented NLP pipelines for intelligent patient query processing.<br>• Designed RESTful APIs for seamless ML inference integration. | [Repository](https://github.com/Sukesh-r-dev) |
+| **Full-Stack Analytics Dashboard**<br><sub>*Web Systems & Scalability*</sub> | `React` `Node.js` `PostgreSQL` `TailwindCSS` | • Engineered high-performance dashboard with real-time data visualization.<br>• Built secure JWT authentication & role-based access control (RBAC).<br>• Optimized database queries for high throughput and low latency. | [Repository](https://github.com/Sukesh-r-dev) |
 
 ---
 
-## ⚡ GitHub Activity & Performance
+## ⚡ GitHub Activity & Analytics
 
-<p align="center">
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sukesh-r-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sukesh's GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sukesh-r-dev&theme=tokyonight&hide_border=true" alt="Sukesh's GitHub Streak" width="48%" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="48%" />
-</p>
+<br />
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="50%" />
+</div>
 
 ---
 
-<p align="center">
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=Sukesh-r-dev&color=0077B5&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</p>
+</div>
