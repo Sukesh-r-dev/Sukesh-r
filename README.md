@@ -68,22 +68,3 @@
 | **Full-Stack Analytics Dashboard**<br><sub>*Web Systems & Scalability*</sub> | `React` `Node.js` `PostgreSQL` `TailwindCSS` | • Engineered high-performance dashboard with real-time data visualization.<br>• Built secure JWT authentication & role-based access control (RBAC).<br>• Optimized database queries for high throughput and low latency. | [Repository](https://github.com/Sukesh-r-dev) |
 
 ---
-
-## ⚡ GitHub Activity & Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sukesh-r-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sukesh's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sukesh-r-dev&theme=tokyonight&hide_border=true" alt="Sukesh's GitHub Streak" width="48%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="50%" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sukesh-r-dev&color=0077B5&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
