@@ -74,15 +74,6 @@
 
 ---
 
-##📊 GitHub Insights & Activity
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sukesh-r-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukesh-r-dev&layout=compact&theme=tokyonight&hide=html,css"/>
-</div>
-
----
-
 ## 📫 Let's Connect & Build Together!
 
 Whether you have a project idea, an open position, or just want to chat about AI/ML and distributed systems, my inbox is always open!
