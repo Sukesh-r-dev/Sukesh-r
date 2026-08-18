@@ -1,7 +1,7 @@
 <div align="center">
 
   <h1>Hi 👋, I'm Sukesh R</h1>
-  <h3><b>Full-Stack Developer | AI/ML Engineer | Software Engineer</b></h3>
+  <h3><b>Full-Stack Developer | AI/ML Engineer | Software Development Engineer(SDE)</b></h3>
 
   <p>
     <a href="https://www.linkedin.com/in/sukesh-r-16637037a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
